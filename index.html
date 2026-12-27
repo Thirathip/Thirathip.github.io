@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thirathip, QA automation engineer</title>
-<meta name="description" content="QA automation portfolio: Playwright, API and mobile testing, with live reports and real bug reports.">
+<title>Thirathip, Senior QA Engineer</title>
+<meta name="description" content="Senior QA Engineer in Bangkok. Try the proof page behind my tests, open a live Playwright report and read real bug reports.">
 <style>
 :root{--bg:#f6f8f7;--ink:#17211e;--soft:#53625d;--line:#cfd8d4;--panel:#fff;--good:#0b6b4f;--bad:#b3261e;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @media (prefers-color-scheme:dark){:root{--bg:#111816;--ink:#e8efec;--soft:#a3b2ac;--line:#2d3a36;--panel:#18211e;--good:#6fd3ae;--bad:#ff9a90}}
@@ -20,6 +20,9 @@ h3{font-size:1.05rem;margin:0 0 4px}
 p{max-width:65ch;margin:0 0 16px}
 .soft{color:var(--soft)}
 .links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px}
+.start{margin:28px 0 0}
+.button{display:inline-block;padding:12px 20px;border-radius:6px;background:var(--good);color:var(--bg);font-weight:600;text-decoration:none}
+.shot{display:block;margin-top:24px}.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
 section{padding:44px 0;border-top:1px solid var(--line)}
 .diff{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;margin:24px 0;font:clamp(.8rem,3.3vw,1.05rem)/1.8 var(--mono);overflow-wrap:anywhere}
 .diff div{display:grid;grid-template-columns:6.5em 1fr;gap:12px}
@@ -33,10 +36,10 @@ footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
 <body>
 <main>
 <header>
-<h1>I test shops, apps and the APIs behind them.</h1>
-<p>I'm Thirathip, a QA engineer working on web, mobile and API test automation for e-commerce.</p>
+<h1>A green test can still check the wrong thing.</h1>
+<p>I'm Thirathip, a Senior QA Engineer in Bangkok with 5+ years in e-commerce, insurance and contact center systems. I use AI to write tests faster, and I build the evidence that shows whether to trust them.</p>
+<p class="start"><a class="button" href="https://thirathip.github.io/qa-proof-pipeline/proof.html#CHK-04">Decide on a failed test</a></p>
 <div class="links">
-<a href="https://github.com/Thirathip/playwright-e2e-demo">Code</a>
 <a href="https://thirathip.github.io/playwright-e2e-demo/">Live test report</a>
 <a href="https://github.com/Thirathip">GitHub profile</a>
 <a href="mailto:thirathip.ns@gmail.com">thirathip.ns@gmail.com</a>
@@ -55,6 +58,25 @@ footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
 </section>
 
 <section>
+<h2>The proof behind a test result</h2>
+<p>Every expected result gets its own check and screenshot, side by side. Checks that look too weak are flagged, and a person makes the final call.</p>
+<a class="shot" href="https://thirathip.github.io/qa-proof-pipeline/proof.html#CHK-04"><img src="proof.png" width="1800" height="1120" alt="Proof page: the shop's checkout screenshot beside a failed check, expected 59.98 and received 59.980000000000004"></a>
+<div class="links">
+<a href="https://thirathip.github.io/qa-proof-pipeline/proof.html#CHK-04">Open the proof page</a>
+<a href="https://github.com/Thirathip/qa-proof-pipeline">Code</a>
+</div>
+</section>
+
+<section>
+<h2>Agree on the test before automating it</h2>
+<p>Each case shows what to do beside what to expect, and where it came from in the requirement. Anything the requirement leaves open becomes a question, not a guess.</p>
+<a class="shot" href="https://thirathip.github.io/qa-proof-pipeline/review.html#CHK-03"><img src="review.png" width="1800" height="1280" loading="lazy" alt="Test case review: one case with its steps beside the expected results, and buttons to agree or ask for a fix"></a>
+<div class="links">
+<a href="https://thirathip.github.io/qa-proof-pipeline/review.html#CHK-03">Open the test case review</a>
+</div>
+</section>
+
+<section>
 <h2>Playwright test suite</h2>
 <p>Login, product list, cart, checkout and accessibility in Chromium, Firefox and WebKit, plus a booking API. Every push runs it and publishes the report.</p>
 <dl>
@@ -62,15 +84,9 @@ footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
 <dt>One break, one signal</dt><dd>Only the login tests use the login form, so a broken form does not turn the whole suite red.</dd>
 <dt>Independent API tests</dt><dd>Each test creates its own booking and cleans it up, so they run in parallel.</dd>
 </dl>
-</section>
-
-<section>
-<h2>Proof behind a green test</h2>
-<p>A small pipeline that ties every expected result to its own check and screenshot, flags checks that look too weak, and asks a person to decide. You can try both pages.</p>
 <div class="links">
-<a href="https://thirathip.github.io/qa-proof-pipeline/proof.html">Proof page</a>
-<a href="https://thirathip.github.io/qa-proof-pipeline/review.html">Test case review</a>
-<a href="https://github.com/Thirathip/qa-proof-pipeline">Code</a>
+<a href="https://thirathip.github.io/playwright-e2e-demo/">Latest report</a>
+<a href="https://github.com/Thirathip/playwright-e2e-demo">Code</a>
 </div>
 </section>
 
@@ -83,9 +99,10 @@ footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
 <h2>Tools</h2>
 <dl>
 <dt>Automation</dt><dd>Playwright, TypeScript, Appium</dd>
-<dt>API</dt><dd>Postman, Playwright request tests</dd>
+<dt>API and data</dt><dd>Postman, Swagger, SQL, MongoDB</dd>
 <dt>Test management</dt><dd>Jira, Zephyr Scale</dd>
 <dt>CI</dt><dd>GitHub Actions</dd>
+<dt>Certified</dt><dd>ISTQB CTFL v4.0</dd>
 </dl>
 </section>
 </main>
