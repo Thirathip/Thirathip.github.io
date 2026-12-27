@@ -23,6 +23,8 @@ p{max-width:65ch;margin:0 0 16px}
 .start{margin:28px 0 0}
 .button{display:inline-block;padding:12px 20px;border-radius:6px;background:var(--good);color:var(--bg);font-weight:600;text-decoration:none}
 .shot{display:block;margin-top:24px}.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.side{display:grid;grid-template-columns:1fr 230px;gap:40px;align-items:start}.side img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+@media(max-width:600px){.side{grid-template-columns:1fr}.side img{max-width:230px}}
 section{padding:44px 0;border-top:1px solid var(--line)}
 .diff{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;margin:24px 0;font:clamp(.8rem,3.3vw,1.05rem)/1.8 var(--mono);overflow-wrap:anywhere}
 .diff div{display:grid;grid-template-columns:6.5em 1fr;gap:12px}
@@ -91,6 +93,21 @@ footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
 </section>
 
 <section>
+<h2>Android tests in Appium</h2>
+<div class="side">
+<div>
+<p>On a public practice app, 19 of the 24 products crash when opened. A test that always taps the first product never notices.</p>
+<p>Behind that crash was another bug: one Bolt T-Shirt added, ten in the cart. It only shows after sorting by price, because in the default order the product crashes first.</p>
+<div class="links">
+<a href="https://github.com/Thirathip/appium-mobile-demo/blob/main/docs/BUGS.md">Read all six bug reports</a>
+<a href="https://github.com/Thirathip/appium-mobile-demo">Code</a>
+</div>
+</div>
+<img src="bolt-shirt.png" width="495" height="1100" loading="lazy" alt="Cart after adding one Bolt T-Shirt: quantity 10, total $ 159.90">
+</div>
+</section>
+
+<section>
 <h2>How I work with AI</h2>
 <p>I use Claude Code to draft tests and tools. A draft counts only once it has run and its checks have been compared with the expected result, because a test that passes may still be checking the wrong thing.</p>
 </section>
@@ -106,6 +123,6 @@ footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
 </dl>
 </section>
 </main>
-<footer class="soft">Everything shown here was built on public practice sites. No employer code or data.</footer>
+<footer class="soft">Everything shown here was built on public practice sites and apps. No employer code or data.</footer>
 </body>
 </html>
