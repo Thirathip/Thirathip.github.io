@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thirathip, QA automation engineer</title>
+<meta name="description" content="QA automation portfolio: Playwright, API and mobile testing, with live reports and real bug reports.">
+<style>
+:root{--bg:#f6f8f7;--ink:#17211e;--soft:#53625d;--line:#cfd8d4;--panel:#fff;--good:#0b6b4f;--bad:#b3261e;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#111816;--ink:#e8efec;--soft:#a3b2ac;--line:#2d3a36;--panel:#18211e;--good:#6fd3ae;--bad:#ff9a90}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,footer{max-width:900px;margin:0 auto;padding:0 24px}
+a{color:var(--good);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--good);outline-offset:3px}
+header{padding:72px 0 56px}
+h1{font-size:clamp(2.1rem,6vw,3.5rem);line-height:1.1;letter-spacing:-.03em;margin:0 0 20px;max-width:17ch;text-wrap:balance}
+h2{font-size:1.5rem;letter-spacing:-.015em;margin:0 0 16px}
+h3{font-size:1.05rem;margin:0 0 4px}
+p{max-width:65ch;margin:0 0 16px}
+.soft{color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.diff{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;margin:24px 0;font:clamp(.8rem,3.3vw,1.05rem)/1.8 var(--mono);overflow-wrap:anywhere}
+.diff div{display:grid;grid-template-columns:6.5em 1fr;gap:12px}
+.good{color:var(--good)}.bad{color:var(--bad)}
+dl{display:grid;grid-template-columns:11rem 1fr;gap:14px 24px;margin:0}
+dt{font-weight:600}dd{margin:0;max-width:60ch}
+@media(max-width:600px){header{padding:48px 0 40px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}}
+footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>I test shops, apps and the APIs behind them.</h1>
+<p>I'm Thirathip, a QA engineer working on web, mobile and API test automation for e-commerce.</p>
+<div class="links">
+<a href="https://github.com/Thirathip/playwright-e2e-demo">Code</a>
+<a href="https://thirathip.github.io/playwright-e2e-demo/">Live test report</a>
+<a href="https://github.com/Thirathip">GitHub profile</a>
+</div>
+</header>
+
+<section>
+<h2>A bug the usual test misses</h2>
+<p>Put a bike light and a fleece jacket in the cart of a well-known practice shop, and checkout shows this:</p>
+<div class="diff" role="group" aria-label="Expected and actual item total">
+<div class="good"><span>Expected</span><span>Item total: $59.98</span></div>
+<div class="bad"><span>Actual</span><span>Item total: $59.980000000000004</span></div>
+</div>
+<p>Swap the jacket for a backpack and the total is correct, so a typical two-item test passes. I narrowed it down to the smallest cart that fails, wrote it up with a likely cause, and left a test that will report when it is fixed.</p>
+<p><a href="https://github.com/Thirathip/playwright-e2e-demo/blob/main/docs/BUGS.md">Read all five bug reports</a></p>
+</section>
+
+<section>
+<h2>Playwright test suite</h2>
+<p>Login, product list, cart, checkout and accessibility in Chromium, Firefox and WebKit, plus a booking API. Every push runs it and publishes the report.</p>
+<dl>
+<dt>Known bugs stay visible</dt><dd>They run as expected failures instead of being skipped, and only after the test has confirmed its own setup worked.</dd>
+<dt>One break, one signal</dt><dd>Only the login tests use the login form, so a broken form does not turn the whole suite red.</dd>
+<dt>Independent API tests</dt><dd>Each test creates its own booking and cleans it up, so they run in parallel.</dd>
+</dl>
+</section>
+
+<section>
+<h2>How I work with AI</h2>
+<p>I use Claude Code to draft tests and tools. A draft counts only once it has run and its checks have been compared with the expected result, because a test that passes may still be checking the wrong thing.</p>
+</section>
+
+<section>
+<h2>Tools</h2>
+<dl>
+<dt>Automation</dt><dd>Playwright, TypeScript, Appium</dd>
+<dt>API</dt><dd>Postman, Playwright request tests</dd>
+<dt>Test management</dt><dd>Jira, Zephyr Scale</dd>
+<dt>CI</dt><dd>GitHub Actions</dd>
+</dl>
+</section>
+</main>
+<footer class="soft">Everything shown here was built on public practice sites. No employer code or data.</footer>
+</body>
+</html>
